@@ -175,3 +175,14 @@ We'd like to particularly thank the following people who sponsored specific feat
 We're also grateful for the following community contributions:
 
 * **Steve MacKinnon** for finding/resolving a bug in `.reset()`
+
+## Headless WebAssembly Stereo C ABI (`signalsmith_stretch.wasm`)
+
+This fork includes a standalone Emscripten SIMD128 (`-O3 -msimd128`) headless stereo C ABI target for AudioWorklet and Node hosts. See [`SOURCE.md`](SOURCE.md) for the full exported function table.
+
+```bash
+source /path/to/emsdk/emsdk_env.sh
+./scripts/build-wasm.sh
+node scripts/smoke-test-wasm.mjs
+```
+
